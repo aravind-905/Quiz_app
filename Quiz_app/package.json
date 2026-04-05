@@ -1,0 +1,22 @@
+{
+  "name": "quiz-app",
+  "version": "1.0.0",
+  "description": "Simple full-stack online quiz web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:frontend": "node frontend-server.js",
+    "dev": "nodemon server.js",
+    "dev:frontend": "nodemon frontend-server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.13.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

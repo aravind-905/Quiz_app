@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="navbar-container"></div>
+
+  <div class="container">
+    <section class="card">
+      <h1>Login</h1>
+      <form id="login-form">
+        <label for="login-username">Username</label>
+        <input id="login-username" name="username" type="text" required>
+
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" required>
+
+        <button type="submit">Login</button>
+      </form>
+      <p>New user? <a href="/register.html">Create an account</a></p>
+    </section>
+  </div>
+
+  <script src="navbar.js" defer></script>
+  <script src="auth.js" defer></script>
+</body>
+</html>

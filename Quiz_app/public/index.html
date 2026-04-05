@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="navbar-container"></div>
+
+  <div class="container">
+    <h1>Online Quiz App</h1>
+
+    <p id="auth-status"></p>
+
+    <section id="quiz-section" class="card">
+      <h2>Take Quiz</h2>
+      <div id="timer-box">
+        <strong>Time Left: </strong><span id="quiz-timer">05:00</span>
+      </div>
+
+      <h3>Categories</h3>
+      <div id="categories-container"></div>
+
+      <h3>Questions</h3>
+      <form id="quiz-form">
+        <div id="questions-container"></div>
+        <button id="submit-quiz-button" type="submit">Submit Quiz</button>
+      </form>
+    </section>
+
+    <section id="quiz-result" class="card" style="display: none;">
+      <h2>Quiz Result</h2>
+      <p id="score-text"></p>
+    </section>
+  </div>
+
+  <script src="navbar.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

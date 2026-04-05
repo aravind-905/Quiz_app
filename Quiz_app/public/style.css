@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f7fb;
+  color: #1a1a1a;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e6e8ec;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: #111;
+}
+
+p {
+  margin: 8px 0;
+  color: #444;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #d0d5dd;
+  background: #fff;
+  color: #111;
+  padding: 9px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0e215b;
+  box-shadow: 0 0 0 2px rgba(79, 124, 255, 0.15);
+}
+
+/* Button */
+button {
+  margin-top: 14px;
+  cursor: pointer;
+  background: #091743;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background 0.2s, transform 0.05s ease;
+}
+
+button:hover {
+  background: #271b07bc;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Status */
+#auth-status {
+  margin: 0 0 12px;
+  font-weight: 700;
+  color: #05164a49;
+}
+
+/* Timer box */
+#timer-box {
+  margin: 0 0 14px;
+  padding: 10px;
+  border-radius: 6px;
+  background: #eef2ff;
+  border: 1px solid #dbe3ff;
+}
+
+#quiz-timer {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Categories */
+#categories-container {
+  margin-bottom: 12px;
+}
+
+#categories-container button {
+  display: block;
+  margin: 0 0 8px;
+}
+
+/* Questions */
+#questions-container > div {
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+#questions-container label {
+  display: block;
+  font-weight: 400;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+#questions-container input[type='radio'] {
+  width: auto;
+  margin-right: 6px;
+}

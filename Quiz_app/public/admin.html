@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="navbar-container"></div>
+
+  <div class="container">
+    <h1>Quiz Admin Panel</h1>
+
+    <section class="card">
+      <h2>Create Category</h2>
+      <form id="category-form">
+        <label for="category-name">Category Name</label>
+        <input id="category-name" type="text" required>
+        <button type="submit">Create Category</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Add Question</h2>
+      <form id="question-form">
+        <label for="question-category">Category</label>
+        <select id="question-category" required></select>
+
+        <label for="question-text">Question</label>
+        <input id="question-text" type="text" required>
+
+        <label for="option-a">Option A</label>
+        <input id="option-a" type="text" required>
+
+        <label for="option-b">Option B</label>
+        <input id="option-b" type="text" required>
+
+        <label for="option-c">Option C</label>
+        <input id="option-c" type="text" required>
+
+        <label for="option-d">Option D</label>
+        <input id="option-d" type="text" required>
+
+        <label for="correct-option">Correct Option</label>
+        <select id="correct-option" required>
+          <option value="option_a">Option A</option>
+          <option value="option_b">Option B</option>
+          <option value="option_c">Option C</option>
+          <option value="option_d">Option D</option>
+        </select>
+
+        <button type="submit">Add Question</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="navbar.js" defer></script>
+  <script src="admin.js" defer></script>
+</body>
+</html>
